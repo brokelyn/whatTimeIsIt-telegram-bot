@@ -139,6 +139,12 @@ The project uses an SQLite database and peewee as ORM because both are
 lightweight and easy to understand. However it is possible to use an external
 database aswell. See `Getting started` section for more details.
 
+### Unit tests
+
+Run `python -m unittest discover -v` from the repository root. The time
+service tests only require `pytz` from `requirements.txt`. They run without
+a bot token or database.
+
 ### Updates
 
 The bot is currently under development. Every important game feature is
